@@ -1,0 +1,68 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  color: rgb(253, 251, 251);
+  text-align: center;
+
+  background: linear-gradient(#091d4d, #6f91ee);
+
+  min-height: 100vh;
+}
+
+/* CENTRALIZA TUDO */
+.container {
+  width: 100%;
+  max-width: 350px;
+  margin: 0 auto;
+  padding: 30px 15px;
+}
+
+/* FOTO CERTINHA */
+.foto {
+  width: 130px;
+  height: 130px;
+  object-fit: cover;
+
+  display: block;
+  margin: 0 auto 20px auto;
+
+  border-radius: 12px;
+}
+
+/* TÍTULO */
+h1 {
+  font-size: 18px;
+  font-weight: 300;
+  margin-bottom: 10px;
+}
+
+/* TEXTO */
+#frase {
+  font-size: 14px;
+  line-height: 1.7;
+  margin-top: 20px;
+  padding: 0 5px;
+}
+.foto {
+  width: 100%;
+  max-width: 300px;
+
+  display: block;
+  margin: 0 auto 20px;
+
+  border-radius: 12px;
+}
+img {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+img {
+  width: 100%;
+  max-width: 300px;
+
+  display: block;
+  margin: 20px auto;
+
+  border-radius: 12px;
+}
